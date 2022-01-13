@@ -1,7 +1,7 @@
-Welcome to the untapped wiki!
+Welcome to the untappedVintage wiki!
 
 
-### untapped Design Documents
+### untappedVintage Design Documents
 
 * [MVP list](https://github.com/HelenEdwards/untapped/wiki/MVP-List)
 * [Schema](#)
