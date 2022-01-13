@@ -61,6 +61,7 @@ This is a mess- I knowwwwwwww....
 |------------|----------|--------------------------|
 | user_id    | integer  | null: false, index       |
 | beer_id    | integer  | null: false, index       |
+| venue_id   | integer  |                          |
 | review_id  | integer  |                          |
 | created_at | datetime | null: false              |
 | updated_at | datetime | null: false              |
