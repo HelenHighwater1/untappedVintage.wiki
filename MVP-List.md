@@ -18,7 +18,7 @@ untapped, an untappd clone, is an application that allows users to review beer, 
 * A user can view an index of check-ins
 * A user can view a specific check-in 
 ## 6. Profile (2/2/22)
-* User profiles display recent activity, and stats such as total beers, favorite beer, wishlist, friends, and events
+* User profiles display recent activity, and stats such as total beers, favorite beer, wishlist, and events
 * A user can edit their profile's personal information
 ## 7. Production README (2/3/22)
 
