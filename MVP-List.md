@@ -1,6 +1,6 @@
 # MVP List
 
-untapped, an untappd clone, is an application that allows users to review beer, check in to bars / breweries and share these check-ins, locations and experiences with other users. 
+untappedVintage, an untappd clone, is an application that allows users to review vintaged or rare beer, check in to bars / breweries and share these check-ins, locations and experiences with other users. 
 
 ## 1. Hosting on Heroku (01/24/22)
 ## 2. New account creation, login, and guest / demo login (01/26/22)
@@ -12,7 +12,7 @@ untapped, an untappd clone, is an application that allows users to review beer, 
 * Users can view beers
 * Users can view Breweries and associated beers
 ## 4. Checkins/ reviews (1/30/22)
-* A signed-in user can check-in to a location, update their checkins, or delete checkins
+* A signed-in user can check-in a new beer, update their checkins, or delete checkins
 * Checkins can include ratings, a review, and users can upload a picture
 ## 5. Review feed (2/1/22)
 * A user can view an index of check-ins
