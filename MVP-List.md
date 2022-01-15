@@ -21,4 +21,6 @@ untappedVintage, an untappd clone, is an application that allows users to review
 * User profiles display recent activity, and stats such as total beers, favorite beer, wishlist, and events
 * A user can edit their profile's personal information
 ## 7. Production README (2/3/22)
+## 7. Bonus Items (2/3/22)
+* Chart displaying average ratings per year aged
 
