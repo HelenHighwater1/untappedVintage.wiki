@@ -11,7 +11,6 @@ This is a mess- I knowwwwwwww....
 | session_token   | string    | null: false, index, unique: true |
 | first_name      | string    | null: false                      |
 | last_name       | string    | null: false                      |
-| location        | string    |                                  |
 | country         | string    |                                  |
 | created_at      | datetime  | null: false                      |
 | updated_at      | datetime  | null: false                      |
@@ -45,23 +44,12 @@ This is a mess- I knowwwwwwww....
 | updated_at   | datetime  | null: false                          |
 
 
-## Venues
-
-| column name | data type | details                              |
-|-------------|-----------|--------------------------------------|
-| id          | integer   | null: false, primary key             |
-| name        | string    | null: false, index                   |
-| type        | string    |                                      |
-| location    |           | ??                                   |
-| updated_at  | datetime  | null: false                          |
-
 ## Check in
 
 | id         | integer  | null: false, primary key |
 |------------|----------|--------------------------|
 | user_id    | integer  | null: false, index       |
 | beer_id    | integer  | null: false, index       |
-| venue_id   | integer  |                          |
 | review_id  | integer  |                          |
 | created_at | datetime | null: false              |
 | updated_at | datetime | null: false              |
