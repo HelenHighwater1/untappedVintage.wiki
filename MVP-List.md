@@ -12,7 +12,7 @@ untappedVintage, an untappd clone, is an application that allows users to review
 * Signed in users can create a new beer and brewery
 * Users can view beers
 * Users can view Breweries and associated beers
-## 4. Checkins/ reviews (1/30/22)
+## 4. Reviews (1/30/22)
 * A signed-in user can check-in a new beer, update their checkins, or delete checkins
 * Checkins can include ratings, a review, and users can upload a picture
 ## 5. Review feed (2/1/22)
