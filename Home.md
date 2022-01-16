@@ -7,3 +7,4 @@ Welcome to the untappedVintage wiki!
 * [Schema](https://github.com/HelenEdwards/untapped/wiki/Schema)
 * [Backend Routes](https://github.com/HelenEdwards/untappedVintage/wiki/Backend-Routes)
 * [Sample State](https://github.com/HelenEdwards/untappedVintage/wiki/Sample-State)
+* [Frontend Routes](https://github.com/HelenEdwards/untappedVintage/wiki/Frontend-Routes)
