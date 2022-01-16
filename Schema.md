@@ -2,8 +2,8 @@
 This is a mess- I knowwwwwwww....
 ## Users
 
-| Column Name     | Data Type | Details                          |
-|-----------------|-----------|----------------------------------|
+|   Column Name   | Data Type |              Details             |
+|:---------------:|:---------:|:--------------------------------:|
 | id              | integer   | null: false, primary key         |
 | username        | string    | null: false, index, unique: true |
 | email           | string    | null: false, index, unique: true |
@@ -12,24 +12,20 @@ This is a mess- I knowwwwwwww....
 | first_name      | string    | null: false                      |
 | last_name       | string    | null: false                      |
 | country         | string    |                                  |
+| image_url       | string    |                                  |
 | created_at      | datetime  | null: false                      |
 | updated_at      | datetime  | null: false                      |
 
-
 ## Beer
 
-| Column Name    | Data Type | Details                  |
-|----------------|-----------|--------------------------|
-| id             | integer   | null: false, primary key |
-| name           | string    | null: false, index       |
-| brewery_id     | integer   | null: false, index       |
-| serving_style  | string    |                          |
-| flavor_profile | string    |                          |
-| vintage        | integer   | null: false              |
-| rating         | integer   |                          |
-| review         | string    |                          |
-| created_at     | datetime  | null: false              |
-| updated_at     | datetime  | null: false              |
+|  Column Name  | Data Type |          Details         |
+|:-------------:|:---------:|:------------------------:|
+| id            | integer   | null: false, primary key |
+| name          | string    | null: false, index       |
+| serving_style | string    |                          |
+| brewery_id    | integer   | null: false, index       |
+| created_at    | datetime  | null: false              |
+| updated_at    | datetime  | null: false              |
 
 
 ## Breweries
@@ -39,17 +35,37 @@ This is a mess- I knowwwwwwww....
 | id           | integer   | null: false, primary key             |
 | name         | string    | null: false, index, uniqueness: true |
 | country      | string    |                                      |
-| brewery_type | string    | ??                                   |
 | created_at   | datetime  | null: false                          |
 | updated_at   | datetime  | null: false                          |
 
 
-## Check in
+## Review 
 
-| id         | integer  | null: false, primary key |
-|------------|----------|--------------------------|
-| user_id    | integer  | null: false, index       |
-| beer_id    | integer  | null: false, index       |
-| review_id  | integer  |                          |
-| created_at | datetime | null: false              |
-| updated_at | datetime | null: false              |
+| column name | data type | details                  |
+|-------------|-----------|--------------------------|
+| id          | integer   | null: false, primary key |
+| user_id     | integer   | null: false, index       |
+| beer_id     | integer   | null: false, index       |
+| image_url   | string    |                          |
+| review      | text      |                          |
+| rating      | integer   | null: false              |
+| created_at  | datetime  | null: false              |
+| updated_at  | datetime  | null: false              |
+
+
+## Flavor Profile
+
+| Column Name | Data Type |          Details         |
+|:-----------:|:---------:|:------------------------:|
+| id          | integer   | null: false, primary key |
+| adjective   | string    | null: false, index       |
+| created_at  | datetime  | null: false              |
+| updated_at  | datetime  | null: false              |
+
+## Beer's Flavor Profiles
+
+|  Column Name  | Data Type |          Details         |
+|:-------------:|:---------:|:------------------------:|
+| id            | integer   | null: false, primary key |
+| flavor_adj_id | integer   |                          |
+| beer_id       | integer   |                          |
