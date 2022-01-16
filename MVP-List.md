@@ -8,17 +8,18 @@ untappedVintage, an untappd clone, is an application that allows users to review
 * Users can use a demo login to access the website
 * Users are not able to use certain features unless they are signed in (creating reviews, checking in, commenting on reviews)
 ## 3. Drinks CRUD (1/28/22)
-* Signed in users can create, edit, update, and delete a beer 
+* Signed in users can create, edit, update, and delete their own review
+* Signed in users can create a new beer and brewery
 * Users can view beers
 * Users can view Breweries and associated beers
 ## 4. Checkins/ reviews (1/30/22)
 * A signed-in user can check-in a new beer, update their checkins, or delete checkins
 * Checkins can include ratings, a review, and users can upload a picture
 ## 5. Review feed (2/1/22)
-* A user can view an index of check-ins
-* A user can view a specific check-in 
+* A user can view an index of reviews
+* A user can view a specific review 
 ## 6. Profile (2/2/22)
-* User profiles display recent activity, and stats such as total beers, favorite beer, wishlist, and events
+* User profiles display recent activity, and stats such as total beers, all reviews, and profile picture
 * A user can edit their profile's personal information
 ## 7. Production README (2/3/22)
 ## 7. Bonus Items (2/3/22)
