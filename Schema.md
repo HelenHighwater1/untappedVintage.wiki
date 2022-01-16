@@ -41,17 +41,18 @@
 
 ## Review 
 
-| column name | data type | details                  |
-|-------------|-----------|--------------------------|
-| id          | integer   | null: false, primary key |
-| user_id     | integer   | null: false, index       |
-| beer_id     | integer   | null: false, index       |
-| image_url   | string    |                          |
-| vintage/ yr | integer   |                          |
-| review      | text      |                          |
-| rating      | integer   | null: false              |
-| created_at  | datetime  | null: false              |
-| updated_at  | datetime  | null: false              |
+| column name   | data type | details                  |
+|---------------|-----------|--------------------------|
+| id            | integer   | null: false, primary key |
+| user_id       | integer   | null: false, index       |
+| beer_id       | integer   | null: false, index       |
+| image_url     | string    |                          |
+| vintage/ yr   | integer   |                          |
+| review        | text      |                          |
+| rating        | integer   | null: false              |
+| flavor profile| array     |                          |
+| created_at    | datetime  | null: false              |
+| updated_at    | datetime  | null: false              |
 
 
 ## Flavor Profile
@@ -63,10 +64,3 @@
 | created_at  | datetime  | null: false              |
 | updated_at  | datetime  | null: false              |
 
-## Beer's Flavor Profiles
-
-|  Column Name  | Data Type |          Details         |
-|:-------------:|:---------:|:------------------------:|
-| id            | integer   | null: false, primary key |
-| flavor_adj_id | integer   |                          |
-| beer_id       | integer   |                          |
