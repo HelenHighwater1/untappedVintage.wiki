@@ -47,6 +47,7 @@
 | user_id     | integer   | null: false, index       |
 | beer_id     | integer   | null: false, index       |
 | image_url   | string    |                          |
+| vintage/ yr | integer   |                          |
 | review      | text      |                          |
 | rating      | integer   | null: false              |
 | created_at  | datetime  | null: false              |
