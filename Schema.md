@@ -1,5 +1,5 @@
 # Database Schema
-This is a mess- I knowwwwwwww....
+
 ## Users
 
 |   Column Name   | Data Type |              Details             |
