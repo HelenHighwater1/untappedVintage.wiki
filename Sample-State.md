@@ -77,7 +77,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Rating cannot be blank"],
+    reviewForm: ["Rating cannot be blank"]
   },
   session: { currentUserId: 25 }
 }
