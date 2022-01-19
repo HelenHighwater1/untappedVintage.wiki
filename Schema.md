@@ -34,6 +34,7 @@
 | created_at    | datetime  | null: false              |
 | updated_at    | datetime  | null: false              |
 
+* `brewery_id` references `breweries`
 * index on `name`
 * index on `brewery_id`
 * `has_many beers` 
@@ -65,16 +66,16 @@
 | vintage/ yr   | integer   |                          |
 | review        | text      |                          |
 | rating        | integer   | null: false              |
-| flavor profile| array     |                          |
+| flavor_profile| array     |                          |
 | created_at    | datetime  | null: false              |
 | updated_at    | datetime  | null: false              |
 
-* index on `user_id`
-* index on `beer_id`
+* `user_id` references `users`
+* `beer_id` references `beers`
 * index on `vintage`
 * `belongs_to user`
 * `belongs_to beer` 
-
+Note - A review's flavor_profile references an array of flavor-profile ids to connect descriptive adjectives to each beer... it is a has many to has many relationship, and starts as an empty array.  Im not sure how to represent that on the schema.
 
 ## flavor_profile
 
