@@ -1,6 +1,6 @@
 # Database Schema
 
-## Users
+## users
 
 |   Column Name   | Data Type |              Details             |
 |:---------------:|:---------:|:--------------------------------:|
@@ -16,7 +16,7 @@
 | created_at      | datetime  | null: false                      |
 | updated_at      | datetime  | null: false                      |
 
-## Beer
+## beer
 
 |  Column Name  | Data Type |          Details         |
 |:-------------:|:---------:|:------------------------:|
@@ -28,7 +28,7 @@
 | updated_at    | datetime  | null: false              |
 
 
-## Breweries
+## breweries
 
 | column name  | data type | details                              |
 |--------------|-----------|--------------------------------------|
@@ -39,7 +39,7 @@
 | updated_at   | datetime  | null: false                          |
 
 
-## Review 
+## review 
 
 | column name   | data type | details                  |
 |---------------|-----------|--------------------------|
@@ -55,7 +55,7 @@
 | updated_at    | datetime  | null: false              |
 
 
-## Flavor Profile
+## flavor_profile
 
 | Column Name | Data Type |          Details         |
 |:-----------:|:---------:|:------------------------:|
