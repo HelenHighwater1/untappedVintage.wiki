@@ -16,6 +16,13 @@
 | created_at      | datetime  | null: false                      |
 | updated_at      | datetime  | null: false                      |
 
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* `has_many reviews`
+* `has_many beers` 
+* `has_many breweries` 
+
 ## beers
 
 |  Column Name  | Data Type |          Details         |
@@ -26,6 +33,12 @@
 | brewery_id    | integer   | null: false, index       |
 | created_at    | datetime  | null: false              |
 | updated_at    | datetime  | null: false              |
+
+* index on `name`
+* index on `brewery_id`
+* `has_many beers` 
+* `has_many vintages`
+* `has_many flavor_profiles` (not sure about this one...)
 
 
 ## breweries
@@ -38,6 +51,8 @@
 | created_at   | datetime  | null: false                          |
 | updated_at   | datetime  | null: false                          |
 
+* index on `name, uniqueness: true`
+* `has_many beers` 
 
 ## review 
 
@@ -54,6 +69,12 @@
 | created_at    | datetime  | null: false              |
 | updated_at    | datetime  | null: false              |
 
+* index on `user_id`
+* index on `beer_id`
+* index on `vintage`
+* `belongs_to user`
+* `belongs_to beer` 
+
 
 ## flavor_profile
 
@@ -64,3 +85,5 @@
 | created_at  | datetime  | null: false              |
 | updated_at  | datetime  | null: false              |
 
+* index on `adjective`
+* `has_many beers`
