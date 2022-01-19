@@ -4,8 +4,8 @@
     reviews: {
       1: {
         id: 1,
-        user_id: 27,
-        beer_id: 11,
+        userId: 27,
+        beerId: 11,
         vintage: 2015,
         rating: 5,
         review: 'This is the best beer on earth!',
@@ -14,16 +14,16 @@
       },
       2: {
         id: 2,
-        user_id: 12,
-        beer_id: 51,
+        userId: 12,
+        beerId: 51,
         vintage: 2018,
         rating: 2,
         review: "Its already losing its effervescence and the taste hasn't improved from earlier years" 
       },
       3: {
         id: 3,
-        user_id: 12,
-        beer_id: 51,
+        userId: 12,
+        beerId: 51,
         vintage: 2021, 
         rating: 4
       }
@@ -32,34 +32,34 @@
       11: {
         id: 1,
         username: "G_Porter",
-        first_name: "Gregory",
-        last_name: "Porter"
+        firstName: "Gregory",
+        lastName: "Porter"
       },
       25: {
         id: 25,
         username: "Hans_Gruber",
-        first_name: "Hans",
-        last_name: "Gruber",
+        firstName: "Hans",
+        lastName: "Gruber",
         country: "Germany",
         email: "Hans4Ever@gmail.de",
         imgUrl: "https://hansGrueber.jpg"
       }
     },
-    beer: {
+    beers: {
         1: {
            id: 1, 
            name: "St. Bernardus 12",
-           serving_style: "serve between 46°F - 57°F in a tulip glass",
-           brewery_id: 12
+           servingStyle: "serve between 46°F - 57°F in a tulip glass",
+           breweryId: 12
         }
-    }
-    brewery: {
+    },
+    breweries: {
         12: {
            id: 12, 
            name: "Brouwerij St. Bernardus",
            country: "Belgium"
         }
-    }
+    },
     flavor_profiles: {
         1: {
            id: 1, 
