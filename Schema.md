@@ -16,7 +16,7 @@
 | created_at      | datetime  | null: false                      |
 | updated_at      | datetime  | null: false                      |
 
-## beer
+## beers
 
 |  Column Name  | Data Type |          Details         |
 |:-------------:|:---------:|:------------------------:|
