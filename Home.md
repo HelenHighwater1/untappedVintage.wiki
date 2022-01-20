@@ -1,5 +1,6 @@
 Welcome to the untappedVintage wiki!
 
+[Live Link](#)
 
 ### untappedVintage Design Documents
 
