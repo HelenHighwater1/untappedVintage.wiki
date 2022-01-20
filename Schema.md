@@ -95,10 +95,13 @@
 |    Column Name    | Data Type |          Details         |
 |:-----------------:|:---------:|:------------------------:|
 | id                | integer   | null: false, primary key |
-| beer_id           | integer   |                          |
-| flavor_profile_id | integer   |                          |
+| beer_id           | integer   | foreign key              |
+| flavor_profile_id | integer   | foreign key              |
 | created_at        | datetime  | null: false              |
 | updated_at        | datetime  | null: false              |
 
+
+* `beer_id` references `beers`
+* `flavor_profile_id` references `flavor_profiles`
 * `has_many beers`
 * `has_many flavor_profiles`
