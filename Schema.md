@@ -1,20 +1,20 @@
 # Database Schema
 
-## users
+## `users`
 
-|   Column Name   | Data Type |              Details             |
-|:---------------:|:---------:|:--------------------------------:|
-| id              | integer   | null: false, primary key         |
-| username        | string    | null: false, index, unique: true |
-| email           | string    | null: false, index, unique: true |
-| password_digest | string    | null: false                      |
-| session_token   | string    | null: false, index, unique: true |
-| first_name      | string    | null: false                      |
-| last_name       | string    | null: false                      |
-| country         | string    |                                  |
-| image_url       | string    |                                  |
-| created_at      | datetime  | null: false                      |
-| updated_at      | datetime  | null: false                      |
+|    Column Name    | Data Type |              Details             |
+|:-----------------:|:---------:|:--------------------------------:|
+| `id`              | integer   | null: false, primary key         |
+| `username`        | string    | null: false, index, unique: true |
+| `email`           | string    | null: false, index, unique: true |
+| `password_digest` | string    | null: false                      |
+| `session_token`   | string    | null: false, index, unique: true |
+| `first_name`      | string    | null: false                      |
+| `last_name`       | string    | null: false                      |
+| `country`         | string    |                                  |
+| `image_url`       | string    |                                  |
+| `created_at`      | datetime  | null: false                      |
+| `updated_at`      | datetime  | null: false                      |
 
 * index on `username, unique: true`
 * index on `email, unique: true`
@@ -23,16 +23,16 @@
 * `has_many beers` 
 * `has_many breweries` 
 
-## beers
+## `beers`
 
 |  Column Name  | Data Type |          Details         |
 |:-------------:|:---------:|:------------------------:|
-| id            | integer   | null: false, primary key |
-| name          | string    | null: false, index       |
-| serving_style | string    |                          |
-| brewery_id    | integer   | null: false, index       |
-| created_at    | datetime  | null: false              |
-| updated_at    | datetime  | null: false              |
+| `id`            | integer   | null: false, primary key |
+| `name`          | string    | null: false, index       |
+| `serving_style` | string    |                          |
+| `brewery_id`    | integer   | null: false, index       |
+| `created_at`    | datetime  | null: false              |
+| `updated_at`    | datetime  | null: false              |
 
 * `brewery_id` references `breweries`
 * index on `name`
@@ -42,49 +42,63 @@
 * `has_many flavor_profiles` (not sure about this one...)
 
 
-## breweries
+## `breweries`
 
 | column name  | data type | details                              |
 |--------------|-----------|--------------------------------------|
-| id           | integer   | null: false, primary key             |
-| name         | string    | null: false, index, uniqueness: true |
-| country      | string    |                                      |
-| created_at   | datetime  | null: false                          |
-| updated_at   | datetime  | null: false                          |
+| `id`           | integer   | null: false, primary key             |
+| `name`         | string    | null: false, index, uniqueness: true |
+| `country`      | string    |                                      |
+| `created_at`   | datetime  | null: false                          |
+| `updated_at`   | datetime  | null: false                          |
 
 * index on `name, uniqueness: true`
 * `has_many beers` 
 
-## review 
+## `review`
 
 | column name   | data type | details                  |
 |---------------|-----------|--------------------------|
-| id            | integer   | null: false, primary key |
-| user_id       | integer   | null: false, index       |
-| beer_id       | integer   | null: false, index       |
-| image_url     | string    |                          |
-| vintage/ yr   | integer   |                          |
-| review        | text      |                          |
-| rating        | integer   | null: false              |
-| flavor_profile| array     |                          |
-| created_at    | datetime  | null: false              |
-| updated_at    | datetime  | null: false              |
+| `id`            | integer   | null: false, primary key |
+| `user_id`       | integer   | null: false, index       |
+| `beer_id`       | integer   | null: false, index       |
+| `image_url`     | string    |                          |
+| `vintage/ yr`   | integer   |                          |
+| `review`        | text      |                          |
+| `rating`        | integer   | null: false              |
+| `flavor_profile`| array     |                          |
+| `created_at`    | datetime  | null: false              |
+| `updated_at`    | datetime  | null: false              |
 
 * `user_id` references `users`
 * `beer_id` references `beers`
 * index on `vintage`
 * `belongs_to user`
 * `belongs_to beer` 
-Note - A review's flavor_profile references an array of flavor-profile ids to connect descriptive adjectives to each beer... it is a has many to has many relationship, and starts as an empty array.  Im not sure how to represent that on the schema.
 
-## flavor_profile
+
+## `flavor_profile`
 
 | Column Name | Data Type |          Details         |
 |:-----------:|:---------:|:------------------------:|
-| id          | integer   | null: false, primary key |
-| adjective   | string    | null: false, index       |
-| created_at  | datetime  | null: false              |
-| updated_at  | datetime  | null: false              |
+| `id`          | integer   | null: false, primary key |
+| `adjective`   | string    | null: false, index       |
+| `created_at`  | datetime  | null: false              |
+| `updated_at`  | datetime  | null: false              |
 
 * index on `adjective`
 * `has_many beers`
+
+
+## `beer_flavor_profiles`
+
+|    Column Name    | Data Type |          Details         |
+|:-----------------:|:---------:|:------------------------:|
+| id                | integer   | null: false, primary key |
+| beer_id           | integer   |                          |
+| flavor_profile_id | integer   |                          |
+| created_at        | datetime  | null: false              |
+| updated_at        | datetime  | null: false              |
+
+* `has_many beers`
+* `has_many flavor_profiles`
