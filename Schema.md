@@ -66,7 +66,6 @@
 | `vintage/ yr`   | integer   |                          |
 | `review`        | text      |                          |
 | `rating`        | integer   | null: false              |
-| `flavor_profile`| array     |                          |
 | `created_at`    | datetime  | null: false              |
 | `updated_at`    | datetime  | null: false              |
 
