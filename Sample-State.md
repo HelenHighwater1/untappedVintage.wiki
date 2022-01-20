@@ -9,7 +9,6 @@
         vintage: 2015,
         rating: 5,
         review: 'This is the best beer on earth!',
-        flavor_profile: [1, 3, 5],
         imageUrl: "https://westvleteren12.jpg"        
       },
       2: {
@@ -60,7 +59,7 @@
            country: "Belgium"
         }
     },
-    flavor_profiles: {
+    flavorProfiles: {
         1: {
            id: 1, 
            adjective: "nutty"
@@ -68,6 +67,18 @@
         2: {
            id: 2, 
            adjective: "hoppy"
+        }
+    },
+    beerFlavorProfiles: {
+        1: {
+           id: 1, 
+           flavorPofileId: 2,
+           beerId: 2
+        }
+        2: {
+           id: 1, 
+           flavorPofileId: 3,
+           beerId: 2
         }
     }
   },
