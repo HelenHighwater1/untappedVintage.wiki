@@ -1,6 +1,6 @@
 Welcome to the untappedVintage wiki!
 
-[Live Link](#)
+[Live Link](https://untappd-vintage.herokuapp.com/#/signup)
 
 ### untappedVintage Design Documents
 
