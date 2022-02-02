@@ -25,4 +25,4 @@ untappedVintage, an untappd clone, is an application that allows users to review
 ## Bonus Items (2/3/22)
 * Chart displaying average ratings per year aged
 * Users can create and view Breweries with associated beers
-
+* Add flavor profile joins table
